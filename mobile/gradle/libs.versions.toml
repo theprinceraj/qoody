@@ -1,7 +1,7 @@
 [versions]
 # Build
 agp = "9.4.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 spotless = "8.10.4"
 ktlint = "1.8.0"
 detekt = "2.0.0-alpha.6"
@@ -27,7 +27,7 @@ roborazzi = "1.77.0"
 turbine = "1.2.1"
 room3 = "3.0.3"
 sqlite = "2.7.1"
-ksp = "2.3.13"
+ksp = "2.3.15"
 
 [libraries]
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "androidxCore" }
